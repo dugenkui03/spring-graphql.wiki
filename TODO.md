@@ -1,0 +1,13 @@
+#### 已经提交
+- https://github.com/spring-projects/spring-graphql/pull/296
+- https://github.com/spring-projects/spring-graphql/pull/295
+
+#### 正在进行
+batchMethod 支持参数解析器
+
+
+#### 规划
+1. 如果 @Source 被接受，那么 batchMethod 中的 @Source 也应该被接受，因为可能有扩展解析类型可能是 List<Object>；
+2. 默认的指令解析器：Query，类名等
+
+

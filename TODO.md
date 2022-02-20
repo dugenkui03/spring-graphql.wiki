@@ -8,6 +8,9 @@ batchMethod 支持参数解析器
 
 #### 规划
 1. 如果 @Source 被接受，那么 batchMethod 中的 @Source 也应该被接受，因为可能有扩展解析类型可能是 List<Object>；
-2. 默认的指令解析器：Query，类名等
+2. 默认的指令解析器：Query，类名等;
+3. batchMethod 参数是否需要验证：
+![image](https://user-images.githubusercontent.com/18216266/154828770-3a3e52a1-67b0-4b37-ad97-356c57b8e85c.png)
+
 
 

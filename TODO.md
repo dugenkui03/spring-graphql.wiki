@@ -11,6 +11,8 @@ batchMethod 支持参数解析器
 2. 默认的指令解析器：Query，类名等;
 3. batchMethod 参数是否需要验证：
 ![image](https://user-images.githubusercontent.com/18216266/154828770-3a3e52a1-67b0-4b37-ad97-356c57b8e85c.png)
+4. 哪些东西放到 spring graphql 中
+![image](https://user-images.githubusercontent.com/18216266/155196492-35faa847-85a9-4b9d-ad1d-322b03bf6ad6.png)
 
 
 

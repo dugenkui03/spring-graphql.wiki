@@ -13,6 +13,7 @@ batchMethod 支持参数解析器
 ![image](https://user-images.githubusercontent.com/18216266/154828770-3a3e52a1-67b0-4b37-ad97-356c57b8e85c.png)
 4. 哪些东西放到 spring graphql 中
 ![image](https://user-images.githubusercontent.com/18216266/155196492-35faa847-85a9-4b9d-ad1d-322b03bf6ad6.png)
-
+5. 如果有一个空文件/语法错误 的资源，那么所有的资源都会加载失败，是否应该允许忽略，或者自定义加载策略
+![image](https://user-images.githubusercontent.com/18216266/155386880-50fcd395-35ef-4776-82c8-05af5b72cc50.png)
 
 

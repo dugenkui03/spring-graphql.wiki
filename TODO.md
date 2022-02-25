@@ -15,5 +15,8 @@ batchMethod 支持参数解析器
 ![image](https://user-images.githubusercontent.com/18216266/155196492-35faa847-85a9-4b9d-ad1d-322b03bf6ad6.png)
 5. 如果有一个空文件/语法错误 的资源，那么所有的资源都会加载失败，是否应该允许忽略，或者自定义加载策略
 ![image](https://user-images.githubusercontent.com/18216266/155386880-50fcd395-35ef-4776-82c8-05af5b72cc50.png)
+6. 要有逆向操作，因为是个接口
+![image](https://user-images.githubusercontent.com/18216266/155768728-013eb22a-29a4-4883-90a5-382792c025cf.png)
+
 
 

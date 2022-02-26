@@ -18,5 +18,6 @@ batchMethod 支持参数解析器
 6. 要有逆向操作，因为是个接口
 ![image](https://user-images.githubusercontent.com/18216266/155768728-013eb22a-29a4-4883-90a5-382792c025cf.png)
 
+一个字段呗多次绑定，需要处理这种冲突，参考其他模块处理方式。
 
 

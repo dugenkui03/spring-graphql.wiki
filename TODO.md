@@ -23,5 +23,6 @@ batchMethod 支持参数解析器
 这个不是线程安全的，需要new 对象
 <img width="720" alt="image" src="https://user-images.githubusercontent.com/18216266/156493735-8057120e-56b9-4c1c-8c7b-0f0997b80804.png">
 
-
+支持配置异步fetcher
+https://docs.spring.io/spring-framework/docs/current/reference/html/web.html#mvc-ann-async
 

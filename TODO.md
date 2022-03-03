@@ -20,4 +20,8 @@ batchMethod 支持参数解析器
 
 一个字段呗多次绑定，需要处理这种冲突，参考其他模块处理方式。
 
+这个不是线程安全的，需要new 对象
+<img width="720" alt="image" src="https://user-images.githubusercontent.com/18216266/156493735-8057120e-56b9-4c1c-8c7b-0f0997b80804.png">
+
+
 
